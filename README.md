@@ -18,3 +18,6 @@
 ## 🛠 Стек
 * **Движок:** Godot Engine (GDScript)
 * **Графика и звук:** Aseprite, Reaper
+
+## Видео
+[![Смотреть геймплей на Rutube](ссылка_на_видео)](https://rutube.ru/video/private/1f7c3fa7ee36eafe1d5c61b9be1fd805/?p=qiGzDSgVE7hWFDqWgKpmAQ)
